@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Cadastro</title>
+    </head>
+    <body>
+        <form method="POST">
+            <h1>Cadastro de pessoas</h1>
+            <input name="nome" placeholder="Nome" required>
+            <input name="email" type="email" placeholder="Email">
+            <input name="telefone" type="tel" inputmode="numeric" maxlength="11" pattern="[0-9]{10,11}" title="Somente números, com DDD" placeholder="Telefone (só números)" required oninput="this.value = this.value.replace(/\D/g, '')">
+            <input name="cidade" placeholder="Cidade">
+            <button type="submit">Cadastrar</button>
+        </form>
+    </body>
+</html>
