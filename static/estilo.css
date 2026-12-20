@@ -1,5 +1,9 @@
 body {
-    background-color: lightgreen;
+    background-image: url("/static/circuito.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: rgb(202, 138, 98);
     font-family: Verdana, sans-serif;
     margin: 0;
     min-height: 100vh;
@@ -12,4 +16,18 @@ body {
 .card {
     width: 100%;
     max-width: 380px;
+}
+
+.text-rena {
+    color: rgba(107, 57, 27, 0.667);
+}
+
+.btn-rena {
+    background-color: rgba(107, 57, 27, 0.667);
+    color:antiquewhite;
+}
+
+.btn-rena:hover {
+    background-color: rgba(147, 73, 37, 0.667);
+    color:antiquewhite;
 }

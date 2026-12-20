@@ -8,6 +8,7 @@ Sistema de três camadas: frontend com telas de login e cadastro, backend interm
 - SQLite
 - HTML e CSS
 - JavaScript
+- Bootstrap
 
 ## Organização em camadas
 - **Repositório**: só faz consultas ao banco (`pessoas_repositorio.py`, `usuarios_repositorio.py`)
@@ -24,3 +25,7 @@ Sistema de três camadas: frontend com telas de login e cadastro, backend interm
 - `/login`: Entra na conta de um usuário já cadastrado.
 - `/cadastro`: Cadastra uma pessoa, com nome, email, telefone e cidade.
 - `/pessoas`: Mostra as pessoas já cadastradas.
+
+## Créditos
+- Visual feito com [Bootstrap 5](https://getbootstrap.com/)
+- A ilustração de fundo (`static/circuito.svg`) foi criada com ajuda de IA
